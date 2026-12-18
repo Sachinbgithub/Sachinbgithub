@@ -95,12 +95,4 @@ I build **scalable mobile apps, backend systems, and cloud-ready applications.**
 
 ---
 
-# My Contributions
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/soham-1902/soham-1902/output/snake.svg"/>
-</p>
-
----
-
 ⭐ **Always exploring new technologies and building impactful software.**
